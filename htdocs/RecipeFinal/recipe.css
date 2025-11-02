@@ -1,0 +1,115 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("Pictures/background.jpg");
+    background-size: cover;
+}
+
+.container {
+    width: 50%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: papayawhip;
+    padding: 20px 0;
+    text-align: center; /* Center align the content */
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    vertical-align: middle; /* Align logo vertically */
+}
+
+h1 {
+    display: inline;
+    vertical-align: middle; /* Align heading vertically */
+}
+
+.navbar ul {
+    list-style-type: none;
+    padding: 0;
+  text-align: center; /* Center align the navbar */
+}
+
+.navbar li {
+    display: inline;
+    margin-right: 10px;
+}
+
+.button {
+    text-decoration: none;
+    padding: 5px 10px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: darkgray;
+}
+
+.form-container,
+.search-container {
+    width: 50%; /* Adjust width as needed */
+    margin: 20px auto; /* Center align and provide margin */
+    padding: 20px;
+    background-color: papayawhip;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.form-container h2,
+.search-container h2 {
+    margin-top: 0;
+    text-align: center; /* Center align heading */
+}
+
+.form-container label,
+.search-container label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-container input[type="text"],
+.form-container textarea,
+.form-container input[type="file"],
+.form-container select,
+.search-container input[type="text"] {
+    width: calc(100% - 22px); /* Adjust for border width */
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.form-container input[type="submit"],
+.search-container input[type="submit"] {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-container input[type="submit"]:hover,
+.search-container input[type="submit"]:hover {
+    background-color: darkgray;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: #333;
+    color: white;
+}
+
+footer p {
+    margin: 0;
+}

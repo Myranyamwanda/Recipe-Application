@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Jost', sans-serif;
+    background: papayawhip;
+}
+
+.container {
+    position: relative;
+    width: 800px;
+    height: 600px;
+    background: url("Pictures/background.jpg") no-repeat center/cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+#toggle {
+    display: none;
+}
+
+.signup-form, .login-form {
+    width: 50%;
+    padding: 40px;
+    box-sizing: border-box;
+    transition: transform 0.6s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-form {
+    background: rgba(255, 255, 255, 0.8);
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.login-form {
+    background: rgba(255, 255, 255, 0.8);
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    transform: translateX(100%);
+}
+
+#toggle:checked ~ .form-container .signup-form {
+    transform: translateX(-100%);
+}
+
+#toggle:checked ~ .form-container .login-form {
+    transform: translateX(0%);
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 2em;
+    text-align: center;
+    color: black;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+select {
+    padding-right: 100px;
+}
+
+button {
+    background: black;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: darkgrey;
+}
+
+.toggle-label {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    cursor: pointer;
+    color: #333;
+}
+
+.toggle-label:hover {
+    text-decoration: underline;
+}

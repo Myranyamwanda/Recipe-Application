@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Category</title>
+    <link rel="stylesheet" href="category.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img id="logo" src="Pictures/cookinghub logo.png" alt="Logo" class="logo">
+            <h1>Cooking Hub</h1>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#all-recipes" class="button">All Recipes</a></li>
+                    <li><a href="#Search" class="button">Search</a></li>
+                    <li><a href="#store" class="button">Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <h2>Add Category</h2>
+    <form action="category.php" method="POST">
+        <label for="category">Category Name:</label>
+        <input type="text" id="category" name="category" required>
+        <input type="hidden" name="form_type" value="category">
+        <!-- You can add more inputs for other category details if needed -->
+        <button type="submit">Add Category</button>
+    </form>
+    <footer>
+        <p>&copy; 2024 Cooking Hub. All rights reserved.</p>
+    </footer>
+</body>
+</html>
